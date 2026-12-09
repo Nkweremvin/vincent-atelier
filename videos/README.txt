@@ -1,0 +1,1 @@
+Add MP4 or WebM portfolio previews in this folder. Update the relevant project card data-video path in index.html when adding video playback.
