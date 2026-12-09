@@ -1,0 +1,1 @@
+Add your own optimized project thumbnails in this folder. The portrait image is expected at images/profile-vincent.jpg. Add portfolio-ugc.jpg, portfolio-skincare.jpg, portfolio-supplement.jpg, portfolio-beauty.jpg, portfolio-fitness.jpg, portfolio-motion.jpg, portfolio-campaign.jpg and social-preview.jpg as needed.
